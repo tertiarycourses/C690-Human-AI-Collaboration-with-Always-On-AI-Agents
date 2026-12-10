@@ -4,4 +4,4 @@ Gmail result/source IDs or error:
 Calendar result/source IDs or error:
 Corrected draft:
 Actual stop state:
-Screenshot path (Muse or Dots):
+Evidence screenshot path (Muse or Dots):

@@ -1,6 +1,6 @@
 # Labs — Human-AI Collaboration with Always On AI Agents
 
-**The story:** you are the founder-CEO of Kopi Kaki Co., a fictional Singapore kopi startup opening its Tiong Bahru flagship on 1 Dec 2026. AI agents help you start it — three mandatory topics and one bonus topic, one workspace (`~/kopi-kaki`).
+**The story:** you are the founder-CEO of Kopi Kaki Co., a fictional Singapore kopi startup opening its Tiong Bahru flagship on 1 Mar 2027. AI agents help you start it — three mandatory topics, a group activity on three multi-agent simulators and one bonus topic (a micro-drama with Meta Muse), one workspace (`~/kopi-kaki`).
 
 **Copy-ready prompts:** open the [Lab Prompts page](../prompts/index.html) (also online on the course GitHub Page) — pick a lab, click **Copy**.
 
@@ -24,25 +24,21 @@ Each folder contains `README.md`, `LAB-<code>-Instructions.pdf` (printable, ever
 
 | Lab | Title | How agents work | Time | Instructions |
 |---|---|---|---|---|
+| Group Activity | [Multi-Agent Simulators: Three Teams, Three Groups](group-activity-multi-agent-simulators/README.md) | A coordinator and named specialists; you approve | 30 min | [PDF](group-activity-multi-agent-simulators/LAB-GA-Instructions.pdf) |
 | Lab 4 | [Activity 4 — Your Social Media Team: Five Bots in One Group Chat](lab04-social-media-marketing-team/README.md) | Multiple named bots in one group chat | 60 min | [PDF](lab04-social-media-marketing-team/LAB-04-Instructions.pdf) |
 | Lab 5 | [Activity 5 — Your Video Team on a Kanban Board](lab05-video-production-team/README.md) | Agent team on a Kanban board + human gates | 115 min | [PDF](lab05-video-production-team/LAB-05-Instructions.pdf) |
 | Lab 6 | [Activity 6 — Crons Make Next Week's Posts and Video While You Sleep](lab06-content-crons/README.md) | Scheduled jobs that start the team's work | 30 min | [PDF](lab06-content-crons/LAB-06-Instructions.pdf) |
 
-## Bonus topic (optional) · Kopi Kaki as a one-person company in Paperclip
+## Bonus topic (optional) · Micro-drama with Meta Muse: an old man's biggest dream
 
 | Lab | Title | How agents work | Time | Instructions |
 |---|---|---|---|---|
-| Bonus Lab | [Paperclip: Run Kopi Kaki as a One-Person Company](bonus-paperclip-one-person-company/README.md) | AI company with an org chart, governed by you | 60 min | [PDF](bonus-paperclip-one-person-company/LAB-B-Instructions.pdf) |
-
-## Evidence to keep
-- Lab 1: ONE Meta Muse or OpenAI Dots screenshot.
-- Lab 3: ONE Hermes Desktop screenshot of your professional PPT.
-- Lab 5: TWO screenshots — your Hermes Kanban board and the video it produced.
+| Bonus Lab | [Micro-Drama: a 4 to 7 Episode Series with Meta Muse](bonus-micro-drama-meta-muse/README.md) | One storyboard, one character set, one prompt per episode | 60 min | [PDF](bonus-micro-drama-meta-muse/LAB-B-Instructions.pdf) |
 
 ## Conventions
-- Prompts are plain English; terminal commands are marked `bash`.
+- Prompts are plain English: paste them into Hermes Desktop or the agent's chat, never a terminal.
 - Hermes: in the chat box click + → Folder… and choose your kopi-kaki folder, then ask Mia to read and follow `AGENTS.md`.
 - Nothing public is ever posted or sent without your explicit APPROVE.
-- Platforms move fast — if a command differs on your version, check `--help` and the official docs ([Hermes](https://hermes-agent.nousresearch.com/docs/) · [Paperclip](https://github.com/paperclipai/paperclip) · [OpenAI Dots](https://learn.chatgpt.com/docs/dots/getting-started)).
+- Platforms move fast — if a screen looks different on your version, check the official docs ([Hermes](https://hermes-agent.nousresearch.com/docs/) · [Simulators](https://tertiarycourses.github.io/C690-Human-AI-Collaboration-with-Always-On-AI-Agents/simulators/) · [Meta AI](https://www.meta.ai/) · [OpenAI Dots](https://learn.chatgpt.com/docs/dots/getting-started)).
 
 <sub>Part of the course **Human-AI Collaboration with Always On AI Agents** (C690) · © 2026 Tertiary Infotech Academy Pte Ltd · www.tertiarycourses.com.sg</sub>

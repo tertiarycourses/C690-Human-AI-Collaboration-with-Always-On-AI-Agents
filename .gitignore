@@ -17,3 +17,6 @@ source-wsq/
 /tools/
 assessment/
 reference/
+
+# Retired courseware of this C-code (one folder per code, 2026-12-06)
+/Archive/
